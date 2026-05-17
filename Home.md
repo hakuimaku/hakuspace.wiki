@@ -16,3 +16,6 @@
 With these specs, the dotfiles run super smoothly. Feel free to use this as a reference to compare with your own rig."
 
 ## Let's get started!
+1. [Important Note]()
+2. [Haku Space Main Wiki](https://github.com/hakuimaku/hakuspace/wiki/Haku-Space-Overview)
+3. [Keybindding]()
