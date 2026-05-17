@@ -1,4 +1,5 @@
-# Crucial notes if you’re using this as your main desktop (Skip this if you’re just here to reference the configs)
+# Important Note
+**⚠️ Crucial notes if you’re using this as your main desktop (Skip this if you’re just here to reference the configs)**
 
 ## 1) Core Services
 - Haku Space relies on Pipewire (Audio), NetworkManager (Internet), Blueman (Bluetooth), and power-profiles-daemon (Power).
