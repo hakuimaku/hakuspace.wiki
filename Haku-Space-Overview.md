@@ -1,12 +1,12 @@
 # Haku Space Overview
 
-## 1) Hyprland Configuration
+## 1) ⚙️ Hyprland Configuration
 - Path: `~/.config/hypr`
 - Main configs: `hyprland.lua` and `keybinding.lua`.
 
 ---
 
-## 2) Global Font Mechanism
+## 2) 🎨 Global Font Mechanism
 - Global desktop variables are stored in `~/.config/hypr/env.lua`.
 - When you select Change Theme via the Haku Menu (SUPER + TAB), you can pick a font and enter the font size.
 - Once selected, scripts named `gen-...-style.sh` (in `~/.local/bin`) will automatically reload the corresponding config files, updating the fonts across all related apps. (references: https://github.com/hakuimaku/hakuspace/wiki/Important-Note#2-manual-customization).
@@ -14,7 +14,7 @@
 
 ---
 
-## 3) Asset Locations
+## 3) 📍 Asset Locations
 - Icons: `~/.icons`
 - Themes: `~/.themes`
 - User scripts: `~/.local/bin`
@@ -25,7 +25,7 @@
 
 ---
 
-## 4) Waybar Tweaks & Controls
+## 4) 🌈 Waybar Tweaks & Controls
 - Setup: To enable the Clock module, open the Waybar config file and set your custom timezone and locale.
 - Audio & Brightness: Scroll to adjust volume/brightness levels.
 - Brightness Module: Left-click to toggle hyprsunset ON, right-click to turn it OFF.
@@ -34,12 +34,12 @@
 
 ---
 
-## 5) Customizing Haku Menu Options
+## 5) 📒 Customizing Haku Menu Options
 - Open the menu (SUPER + TAB), scroll to the bottom, and select Settings (or run `~/.local/bin/quick_settings`).
 - You can add or remove menu items here. Just follow the pattern I used in the file.
 
 ---
 
-## 6) Workspace 1: The Idle Screen & Hidden Features Haku Space
+## 6) 🌠 Workspace 1: The Idle Screen & Hidden Features Haku Space
 - Open your terminal on Workspace 1 and type `haku` or `hakunet` for a little surprise. To close them, just append the 'clear' argument (e.g., `haku clear`).
 - Cava Underbar: To toggle a Cava visualizer right below Waybar, select Cava Underbar from the Haku Menu. It automatically hides during fullscreen and reappears when you exit. To disable it completely, just toggle it again in the Haku Menu.
