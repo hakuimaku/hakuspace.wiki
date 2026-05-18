@@ -3,6 +3,7 @@
 
 ## 1) Core Services
 - Haku Space relies on Pipewire (Audio), NetworkManager (Internet), Blueman (Bluetooth), and power-profiles-daemon (Power).
+- Monitor: eDP-1.
 - Remove competing services to avoid conflicts.
 - Otherwise, you'll need to manually rewrite the configs.
 > (I’ll list which scripts and configs depend on these services soon).
