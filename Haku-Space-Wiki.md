@@ -1,4 +1,4 @@
-# Haku Space Overview
+# Haku Space Wiki
 
 ## 1) ⚙️ Hyprland Configuration
 - Path: `~/.config/hypr`
