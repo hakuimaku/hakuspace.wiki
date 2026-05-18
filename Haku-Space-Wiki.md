@@ -10,7 +10,7 @@
 - Global desktop variables are stored in `~/.config/hypr/env.lua`.
 - When you select Change Theme via the Haku Menu (SUPER + TAB), you can pick a font and enter the font size.
 - When you set a wallpaper, pywal and colorthief will automatically grab the colors and apply them.
-- Once selected, scripts named `gen-...-style.sh` (in `~/.local/bin`) will automatically reload the corresponding config files, updating the font and color across all related apps. (List of apps that will be affected: [Here](https://github.com/hakuimaku/hakuspace/wiki/Important-Note#2-manual-customization) ).
+- Once selected, scripts named `gen-...-style.sh` (in `~/.local/bin`) will automatically reload the corresponding config files, updating the font and color across all related apps. (List of apps that will be affected: [Here](https://github.com/hakuimaku/hakuspace/wiki/Important-Note#3-manual-customization) ).
 - Scripts used for changes (located at `~/.local/bin`)
   - `updatetheme`: The main theme updater.
   - `changetheme`: Allows you to pick fonts.
