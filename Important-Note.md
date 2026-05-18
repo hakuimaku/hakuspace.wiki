@@ -6,11 +6,29 @@
 - Monitor: eDP-1.
 - Remove competing services to avoid conflicts.
 - Otherwise, you'll need to manually rewrite the configs.
-> (I’ll list which scripts and configs depend on these services soon).
+
+## 2) System Core Setup Structure
+This is for anyone who can't use the core services listed above. Hope it helps you find and reconfigure the alternative services you prefer.
+### Monitor:
+- **Dependency:** `eDP-1`
+- Config: `hyprland.lua`
+- Script:
+  - `display_select`
+  - `wallmpvselect`
+
+### Power
+- **Dependency:** `power-profiles-daemon`  
+- Config: `Waybar`
+- Script: 
+  - `power_toggle`
+
+### Audio
+- **Dependency:** `pipewire`  
+- Config: `Waybar`, `Cava`
 
 ---
 
-## 2) Manual Customization
+## 3) Manual Customization
 Keep an eye on these 5 pairs:
 
     [hyprlock] hyprlock.conf == hyprlock.conf.in
