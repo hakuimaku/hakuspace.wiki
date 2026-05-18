@@ -6,10 +6,11 @@
 
 ---
 
-## 2) 🎨 Global Font Mechanism
+## 2) 🎨 Global Font & Color Mechanism
 - Global desktop variables are stored in `~/.config/hypr/env.lua`.
 - When you select Change Theme via the Haku Menu (SUPER + TAB), you can pick a font and enter the font size.
-- Once selected, scripts named `gen-...-style.sh` (in `~/.local/bin`) will automatically reload the corresponding config files, updating the fonts across all related apps. (references: https://github.com/hakuimaku/hakuspace/wiki/Important-Note#2-manual-customization).
+- When you set a wallpaper, pywal and colorthief will automatically grab the colors and apply them.
+- Once selected, scripts named `gen-...-style.sh` (in `~/.local/bin`) will automatically reload the corresponding config files, updating the font and color across all related apps. (List of apps that will be affected: [Here](https://github.com/hakuimaku/hakuspace/wiki/Important-Note#2-manual-customization) ).
 - Note: Avoid modifying `env.lua` manually.
 
 ---
