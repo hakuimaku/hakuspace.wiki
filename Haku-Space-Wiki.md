@@ -42,8 +42,10 @@ After install.sh and first boot into hyprland, you should run script `updatethem
 ---
 
 ## 5) 📒 Customizing Haku Menu Options
-- Open the menu (SUPER + TAB), scroll to the bottom, and select Settings (or run `~/.local/bin/hakumenu`).
+- Open the menu (SUPER + TAB), go to tab `Setting` and choose option `Haku Menu Setting`
+- To customize the options in Haku Menu, check the script that matches each tab (for example, the `General` tab is handled by `~/.local/bin/hm-general`).
 - You can add or remove menu items here. Just follow the pattern I used in the file.
+- Need script: `hakumenu` (main), `hm-general`, `hm-theme`, `hm-setting`.
 
 ---
 
