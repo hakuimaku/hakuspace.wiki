@@ -43,5 +43,5 @@ Keep an eye on these 5 pairs:
 
 Make sure to keep both files in sync. I set it up this way so updatetheme and changetheme can easily swap global font variables.
 To keep things simple: only edit the .in files, then open your terminal and run `updatetheme` to reload your changes.
-> See more how it work: [Here](https://github.com/hakuimaku/hakuspace/wiki/Haku-Space-Overview#2-global-font-mechanism)
+> See more how it work: [Here](https://github.com/hakuimaku/hakuspace/wiki/Haku-Space-Wiki#2--global-font--color-mechanism)
 
