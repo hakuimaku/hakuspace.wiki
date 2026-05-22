@@ -57,7 +57,7 @@
 | SUPER + SHIFT + P     | Fullscreen screenshot (as above, no region)                      |
 | SUPER + V             | Clipboard menu (`~/.local/bin/clip_menu`)                        |
 | SUPER + F11           | Screen record (`~/.local/bin/record`)                            |
-| SUPER + TAB           | Quick settings (`~/.local/bin/quick_settings`)                   |
+| SUPER + TAB           | Quick settings (`~/.local/bin/hakumenu`)                   |
 | SUPER + A             | Toggle Waybar (`~/.local/bin/waybar_toggle`)                     |
 | SUPER + K             | Display select (`~/.local/bin/display_select`)                   |
 | SUPER + Y             | Wallpaper select (`~/.local/bin/wallselect`)                     |
