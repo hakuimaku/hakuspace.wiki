@@ -42,7 +42,7 @@ After install.sh and first boot into hyprland, you should run script `updatethem
 ---
 
 ## 5) 📒 Customizing Haku Menu Options
-- Open the menu (SUPER + TAB), scroll to the bottom, and select Settings (or run `~/.local/bin/quick_settings`).
+- Open the menu (SUPER + TAB), scroll to the bottom, and select Settings (or run `~/.local/bin/hakumenu`).
 - You can add or remove menu items here. Just follow the pattern I used in the file.
 
 ---
