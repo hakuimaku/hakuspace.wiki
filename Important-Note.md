@@ -28,20 +28,5 @@ This is for anyone who can't use the core services listed above. Hope it helps y
 
 ---
 
-## 3) Manual Customization
-Keep an eye on these 5 pairs:
-
-    [hyprlock] hyprlock.conf == hyprlock.conf.in
-
-    [kitty] kitty.conf == kitty.conf.in
-
-    [rofi] config.rasi == config.rasi.in
-
-    [waybar] style.css == style.css.in
-
-    [swaync] style.css == style.css.in
-
-Make sure to keep both files in sync. I set it up this way so updatetheme and changetheme can easily swap global font variables.
-To keep things simple: only edit the .in files, then open your terminal and run `updatetheme` to reload your changes.
-> See more how it work: [Here](https://github.com/hakuimaku/hakuspace/wiki/Haku-Space-Wiki#2--global-font--color-mechanism)
+Go to next page: [Here](https://github.com/hakuimaku/hakuspace/wiki/Haku-Space-Wiki)
 
