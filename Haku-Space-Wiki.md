@@ -8,17 +8,13 @@ After install.sh and first boot into hyprland, you should run script `updatethem
 
 ---
 
-## 2) 🎨 Global Font & Color Mechanism
-- Global desktop variables are stored in `~/.config/hypr/env.lua`.
-- When you select Change Theme via the Haku Menu (SUPER + TAB), you can pick a font and enter the font size.
-- When you set a wallpaper, pywal and colorthief will automatically grab the colors and apply them.
-- Once selected, scripts named `gen-...-style.sh` (in `~/.local/bin`) will automatically reload the corresponding config files, updating the font and color across all related apps. (List of apps that will be affected: [Here](https://github.com/hakuimaku/hakuspace/wiki/Important-Note#3-manual-customization) ).
-- Scripts used for changes (located at `~/.local/bin`)
-  - `updatetheme`: The main theme updater.
-  - `changetheme`: Allows you to pick fonts.
-  - `wallselect` & `wallmpvselect`: Handles color changes based on your wallpaper.
-- Note: Avoid modifying `env.lua` manually.
-
+## 2) 🎨 Theme State Injection (Wallpaper → Accent/Font → 5 apps)
+- A single generator `~/.local/bin/gen-style.sh` writes theme *state files* to `~/.local/state/haku_theme/` (defaults: `ACCENT_COLOR=#ffffff`, `FONT_FAMILY`, `FONT_SIZE`).
+- State outputs: `colors.css` + `fonts.css` (GTK CSS), `rofi-style.rasi` (Rofi), `hyprland-style.conf` (Hyprland/Hyprlock via `source`), `kitty-style.conf` (Kitty via `include`).
+- Apps consume state (static config only): Waybar/Swaync `@import` CSS + use `@accent_color`; Rofi `@import` rasi; Hyprland/Hyprlock `source` + use `$font_family`; Kitty `include` state.
+- Wallpaper picker (`wallselect`) extracts an accent color from the selected wallpaper and runs `ACCENT_COLOR="$ACCENT" gen-style.sh`.
+- `~/.local/bin/apply-style.sh` applies GTK font via `gsettings` (best-effort) and reloads/restarts: `hyprctl reload`, Waybar, Swaync, Kitty (`kitty @ load-config`).
+- `changetheme` (Rofi UI) changes only font/size: reads current accent from state, calls `gen-style.sh "$ACCENT" "$FONT" "$SIZE"` then `apply-style.sh`.
 ---
 
 ## 3) 📍 Asset Locations
