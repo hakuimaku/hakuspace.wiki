@@ -1,7 +1,5 @@
 # Haku Space Wiki
 
-After install.sh and first boot into hyprland, you should run script `updatetheme` (type `updatetheme` in terminal) to update font and color for Haku Space if they aren't synchronize.
-
 ## 1) ⚙️ Hyprland Configuration
 - Path: `~/.config/hypr`
 - Main configs: `hyprland.lua` and `keybinding.lua`.
