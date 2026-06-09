@@ -11,20 +11,12 @@
 This is for anyone who can't use the core services listed above. Hope it helps you find and reconfigure the alternative services you prefer.
 ### Monitor:
 - **Dependency:** `eDP-1`
-- Config: `hyprland.lua`
 - Script:
-  - `display_select`
   - `wallmpvselect`
 
 ### Power
 - **Dependency:** `power-profiles-daemon`  
 - Config: `Waybar`
-- Script: 
-  - `power_toggle`
-
-### Audio
-- **Dependency:** `pipewire`  
-- Config: `Waybar`, `Cava`
 
 ---
 
