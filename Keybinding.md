@@ -59,7 +59,6 @@
 | SUPER + F11           | Screen record (`~/.local/bin/record`)                            |
 | SUPER + TAB           | Quick settings (`~/.local/bin/hakumenu`)                   |
 | SUPER + A             | Toggle Waybar (`~/.local/bin/waybar_toggle`)                     |
-| SUPER + K             | Display select (`~/.local/bin/display_select`)                   |
 | SUPER + Y             | Wallpaper select (`~/.local/bin/wallselect`)                     |
 | SUPER + SHIFT + Y     | Video wallpaper select (`~/.local/bin/wallmpvselect`)            |
 | SUPER + T             | Toggle cava visualizer (`~/.local/bin/cava_manager --toggle`)    |
