@@ -1,8 +1,16 @@
 # Haku Space Wiki
 
 ## 1) ⚙️ Hyprland Configuration
-- Path: `~/.config/hypr`
-- Main configs: `hyprland.lua` and `keybinding.lua`.
+Path: ~/.config/hypr/
+- hyprland.lua
+- config/
+    - animation.lua
+    - autostart.lua
+    - config.lua
+    - environment.lua
+    - keybinding.lua
+    - plugin.lua
+    - windowrule.lua
 
 ---
 
@@ -19,7 +27,7 @@
 - Icons: `~/.icons`
 - Themes: `~/.themes`
 - User scripts: `~/.local/bin`
-- Fastfetch logos: `~/Documents`
+- Fastfetch logo, newtab.html & userChrome.css: `~/.local/share/assets`
 - Wallpapers: `~/Pictures/Wallpapers`
 - Lively wallpapers: `~/Videos/Wallpapers`
 - Lively wallpaper thumbnail: in folder Preview `~/Videos/Wallpapers/Preview` and add image .jpg/.png (same name with video) to appear thumbnail in rofi select menu if you want to use lively wallpaper
