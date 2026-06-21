@@ -27,7 +27,7 @@ Path: ~/.config/hypr/
 - Icons: `~/.icons`
 - Themes: `~/.themes`
 - User scripts: `~/.local/bin`
-- Fastfetch logo, newtab.html & userChrome.css: `~/.local/share/assets`
+- Fastfetch logo: `~/.config/fastfetch/`
 - Wallpapers: `~/Pictures/Wallpapers`
 - Lively wallpapers: `~/Videos/Wallpapers`
 - Lively wallpaper thumbnail: in folder Preview `~/Videos/Wallpapers/Preview` and add image .jpg/.png (same name with video) to appear thumbnail in rofi select menu if you want to use lively wallpaper
