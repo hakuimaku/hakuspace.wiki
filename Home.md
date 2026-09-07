@@ -1,20 +1,25 @@
-# Home Page
+# HakuSpace Wiki
 
-- Hey there, welcome to Haku Space! 
-- This is the Haku Space Wiki. Hope it helps you tweak your own Hyprland/Niri setup.
+This wiki explains how to use the features included in HakuSpace. It is written for daily users and does not describe the implementation or source code.
 
-## These dotfiles are running on my daily driver:
+## Quick Start
 
-    Device: MSI Modern 15 B12MO
+- Open the main menu with `SUPER + TAB`.
+- Open the application launcher with `SUPER + R`.
+- Open the notification center with `SUPER + N`.
+- Open the terminal with `SUPER + Q`.
+- Lock the screen with `SUPER + L` when needed.
 
-    CPU: 12th Gen Intel i5-1235U (12) @ 4.40 GHz
+## Topics
 
-    GPU: Intel Iris Xe Graphics [Integrated]
-
-    RAM: 16GB
-
-With these specs, the dotfiles run super smoothly. Feel free to use this as a reference to compare with your own rig.
-
-## Let's get started!
-
-*Coming soon...*
+- [Haku Menu](haku-menu.md): the General, Theme, and Setting menus.
+- [Keybindings](keybindings.md): common shortcuts and window-manager differences.
+- [Wallpapers and themes](wallpaper-and-themes.md): static wallpapers, video wallpapers, accent colors, and themes.
+- [Waybar](waybar.md): status bar layouts and Cava Underbar.
+- [Dockbar](dockbar.md): the application dock, pinned applications, and auto-hide.
+- [Screenshots, recording, and clipboard](capture-and-clipboard.md): saving screenshots, recording video, and clipboard history.
+- [Notifications and quick settings](notifications-and-quick-settings.md): volume, Wi-Fi, Bluetooth, and notifications.
+- [Lock screen, idle, and night light](lock-idle-night-light.md): screen protection and blue-light reduction.
+- [Desktop Icons](desktop-icons.md): displaying the contents of the Desktop folder.
+- [Personal settings](personal-settings.md): supported customizations in `~/hakucfg`.
+- [Troubleshooting](troubleshooting.md): quick checks when a feature does not work.
